@@ -1,4 +1,4 @@
-#  Hackmate AI – Your Personal Coding Copilot
+#  Hackmate AI – Your True Companion for Hacking Hackathons
 
 > Built during **[ Hack for Hackers ]**  
 > An AI-powered assistant that helps developers plan, debug, and accelerate their coding workflow in real time.
